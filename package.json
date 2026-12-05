@@ -51,5 +51,8 @@
   },
   "overrides": {
     "@dotrino/store": "0.12.3"
+  },
+  "dotrino": {
+    "site": "pronostico"
   }
 }
